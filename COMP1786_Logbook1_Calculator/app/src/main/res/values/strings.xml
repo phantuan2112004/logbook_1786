@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">COMP1786_Logbook1_Calculator</string>
+    <string name="number_1_hint">Number 1</string>
+    <string name="number_2_hint">Number 2</string>
+    <string name="result_prefix">Result:</string>
+    <string name="add_symbol">+</string>
+    <string name="subtract_symbol">-</string>
+    <string name="multiply_symbol">*</string>
+    <string name="divide_symbol">/</string>
+    <string name="error_empty_input">Input cannot be empty</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+</resources>
